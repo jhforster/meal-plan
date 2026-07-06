@@ -216,16 +216,19 @@ a.day-row:active {
 .day-details {
   display: grid;
   min-width: 0;
+  overflow: hidden;
   gap: 0.22rem;
 }
 
 .day-meal {
+  display: block;
   min-width: 0;
   font-family: ui-serif, Georgia, serif;
   font-size: 1.05rem;
   font-weight: 600;
   letter-spacing: -0.015em;
   line-height: 1.2;
+  overflow-wrap: anywhere;
 }
 
 .day-meal-link {
@@ -349,11 +352,14 @@ a.day-row:active {
 }
 
 .summary-title {
+  display: block;
+  min-width: 0;
   font-family: ui-serif, Georgia, serif;
   font-size: 1.45rem;
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.15;
+  overflow-wrap: anywhere;
 }
 
 .summary-meta {
@@ -518,6 +524,44 @@ footer p {
 
 footer a {
   text-underline-offset: 0.2em;
+}
+
+@media (max-width: 480px) {
+  .section-heading {
+    align-items: start;
+  }
+
+  .section-note {
+    display: none;
+  }
+
+  .day-row {
+    grid-template-columns: 3.4rem minmax(0, 1fr);
+    gap: 0.55rem;
+    padding-inline: 0.65rem;
+  }
+
+  .day-action {
+    display: none;
+  }
+
+  .day-details,
+  .day-meal,
+  .day-timing,
+  .day-extra,
+  .summary-title,
+  .summary-meta {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .day-meal {
+    font-size: 0.98rem;
+  }
+
+  .summary-title {
+    font-size: 1.32rem;
+  }
 }
 
 @media (min-width: 600px) {
