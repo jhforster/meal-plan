@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="Meal Plan">
     <meta name="description" content="The Forster family meal plan for the week.">
-    <title>Meal Plan · July 6–9</title>
+    <title>Meal Plan · July 13-18</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
@@ -20,7 +20,7 @@
       <div>
         <p class="eyebrow">Forster family</p>
         <h1>Meal plan</h1>
-        <p class="week-dates">July 6–9, 2026</p>
+        <p class="week-dates">July 13-18, 2026</p>
       </div>
     </header>
 
@@ -28,47 +28,60 @@
       <section aria-labelledby="week-overview">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">Bridge week</p>
+            <p class="eyebrow">New job week</p>
             <h2 id="week-overview">At a glance</h2>
           </div>
-          <p class="section-note">No grocery run · Friday trip</p>
+          <p class="section-note">Costco run</p>
         </div>
 
         <nav class="day-list" aria-label="Jump to a day's meal">
-          <div class="day-row" data-date="2026-07-06">
+          <a class="day-row" data-date="2026-07-13" href="#monday">
             <span class="day-name">Mon</span>
             <span class="day-details">
-              <a class="day-meal day-meal-link" href="#monday">Beef rice skillet</a>
-              <span class="day-timing"><strong>Use leftovers</strong> · peppers, eggs</span>
-              <a class="day-extra" href="#monday-chicken-prep"><strong>Also:</strong> chicken prep · 10 min</a>
-              <a class="day-extra" href="#monday-rib-prep"><strong>Also:</strong> rib prep · 10 min</a>
+              <span class="day-meal">Cheesy broccoli rice bake</span>
+              <span class="day-timing"><strong>Cook once</strong> · sets up Tuesday</span>
             </span>
             <span class="day-action cook">Cook</span>
-          </div>
-          <div class="day-row" data-date="2026-07-07">
+          </a>
+          <a class="day-row" data-date="2026-07-14" href="#tuesday">
             <span class="day-name">Tue</span>
             <span class="day-details">
-              <a class="day-meal day-meal-link" href="#tuesday">Quesadillas, ribs &amp; salad</a>
-              <span class="day-timing"><strong>Split dinner</strong> · kids plain, adults clear ribs</span>
-              <a class="day-extra" href="#tuesday-chicken-salad"><strong>Also:</strong> mix chicken salad · 8 min</a>
+              <span class="day-meal">Bake leftovers</span>
+              <span class="day-timing"><strong>Reheat</strong> · fruit and raw veg</span>
             </span>
             <span class="day-action">Easy</span>
-          </div>
-          <a class="day-row" data-date="2026-07-08" href="#wednesday">
+          </a>
+          <a class="day-row" data-date="2026-07-15" href="#wednesday">
             <span class="day-name">Wed</span>
             <span class="day-details">
-              <span class="day-meal">BBQ rib nachos</span>
-              <span class="day-timing"><strong>Clear ribs</strong> · chips + cheese</span>
+              <span class="day-meal">Meatballs, pasta &amp; salad</span>
+              <span class="day-timing"><strong>Shortcut dinner</strong> · sauce from a jar</span>
             </span>
             <span class="day-action cook">Heat</span>
           </a>
-          <a class="day-row" data-date="2026-07-09" href="#thursday">
+          <a class="day-row" data-date="2026-07-16" href="#thursday">
             <span class="day-name">Thu</span>
             <span class="day-details">
-              <span class="day-meal">Clean-out plates</span>
-              <span class="day-timing"><strong>Before travel</strong> · freeze leftovers</span>
+              <span class="day-meal">Tacos or quesadillas</span>
+              <span class="day-timing"><strong>Stovetop only</strong> · Costco protein</span>
             </span>
-            <span class="day-action">Clear</span>
+            <span class="day-action">Easy</span>
+          </a>
+          <a class="day-row" data-date="2026-07-17" href="#friday">
+            <span class="day-name">Fri</span>
+            <span class="day-details">
+              <span class="day-meal">Eat out or takeout</span>
+              <span class="day-timing"><strong>No cooking</strong> · protect the week</span>
+            </span>
+            <span class="day-action">Off</span>
+          </a>
+          <a class="day-row" data-date="2026-07-18" href="#saturday">
+            <span class="day-name">Sat</span>
+            <span class="day-details">
+              <span class="day-meal">Backup easy night</span>
+              <span class="day-timing"><strong>Use what is left</strong> · or freezer fallback</span>
+            </span>
+            <span class="day-action">Flex</span>
           </a>
         </nav>
       </section>
@@ -88,195 +101,148 @@
           <span>Keep awake</span>
         </button>
 
-        <details class="recipe" id="monday" data-date="2026-07-06" open>
+        <details class="recipe" id="monday" data-date="2026-07-13" open>
           <summary>
             <span class="summary-day">Monday</span>
-            <span class="summary-title">Beef rice skillet</span>
-            <span class="summary-meta">15–20 min active · pantry dinner</span>
+            <span class="summary-title">Cheesy broccoli rice sausage bake</span>
+            <span class="summary-meta">25-30 min active · one 9x13 pan</span>
           </summary>
           <div class="recipe-body">
             <div class="recipe-note">
               <strong>Goal</strong>
-              Make dinner feel intentional without creating another leftover problem before travel.
+              Make one low-drama dinner after the Costco run and protect enough leftovers for Tuesday.
             </div>
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Cooked rice or quick-cooking rice</span><strong>enough for dinner</strong></li>
-              <li><span>Leftover ground beef</span></li>
-              <li><span>Peppers, diced or sliced</span></li>
-              <li><span>Onion, diced, or onion powder</span><strong>if available</strong></li>
-              <li><span>Eggs</span><strong>2–4, optional</strong></li>
-              <li><span>Soy sauce, Worcestershire, salsa, or BBQ sauce</span><strong>choose one lane</strong></li>
-              <li><span>Cucumbers, watermelon, plums, or grapes</span><strong>for sides</strong></li>
-              <li><span>Neutral oil, salt, pepper</span></li>
+              <li><span>Mild chicken sausage or smoked sausage</span><strong>1 lb, sliced</strong></li>
+              <li><span>Cooked rice</span><strong>5-6 cups</strong></li>
+              <li><span>Broccoli florets</span><strong>4-5 cups</strong></li>
+              <li><span>Shredded cheddar or Mexican-blend cheese</span><strong>2 cups</strong></li>
+              <li><span>Cream of chicken soup, evaporated milk, or easy cheese sauce</span><strong>about 1 1/2 cups</strong></li>
+              <li><span>Milk or broth</span><strong>1/2 cup</strong></li>
+              <li><span>Garlic powder, salt, and pepper</span></li>
+              <li><span>Buttered breadcrumbs, crushed crackers, or extra cheese</span><strong>optional topping</strong></li>
             </ul>
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Heat a little oil in a wide skillet. Cook peppers and onion until softened and a little browned.</li>
-              <li>Add ground beef and warm it through. Season lightly since the beef is already cooked.</li>
-              <li>Add rice and let it sit for a minute so some grains crisp. Stir and season with soy sauce, Worcestershire, salsa, or a little BBQ sauce.</li>
-              <li>If using eggs, push the rice aside, scramble the eggs in the empty space, then fold everything together.</li>
-              <li>Serve with cucumbers and fruit. Keep it simple; this is a fridge-clearing dinner.</li>
+              <li>Heat oven to 375°F. Grease a 9x13-inch baking dish.</li>
+              <li>Steam or microwave fresh broccoli for 2-3 minutes, just until bright green. If using frozen broccoli, thaw enough that it will not waterlog the bake.</li>
+              <li>Brown sliced sausage in a skillet for 4-6 minutes if there is energy for it. Skip this if the night needs to stay moving.</li>
+              <li>Mix rice, broccoli, sausage, creamy binder, milk or broth, garlic powder, salt, pepper, and 1 1/2 cups cheese in the baking dish or a large bowl.</li>
+              <li>Spread evenly, top with the remaining cheese and optional crumbs, then bake uncovered for 20-25 minutes until hot and bubbling.</li>
+              <li>Before serving, put Tuesday's portion in a container so the leftovers survive dinner.</li>
             </ol>
           </div>
         </details>
 
-        <details class="recipe prep-recipe" id="monday-chicken-prep" data-date="2026-07-06">
-          <summary>
-            <span class="summary-day">Monday prep</span>
-            <span class="summary-title">Break down rotisserie chicken</span>
-            <span class="summary-meta">10 min · sets up Tuesday and Thursday</span>
-          </summary>
-          <div class="recipe-body">
-            <h3>Ingredients</h3>
-            <ul class="ingredients">
-              <li><span>Rotisserie chicken</span><strong>most of 1 bird</strong></li>
-              <li><span>Storage containers</span><strong>2</strong></li>
-            </ul>
-            <h3>Do this</h3>
-            <ol class="steps">
-              <li>Pull the meat off the bones and cut it into bite-size pieces.</li>
-              <li>Put smaller, drier pieces in one container for <a class="inline-link" href="#tuesday">Tuesday quesadillas</a>.</li>
-              <li>Put the bigger pieces in another container for <a class="inline-link" href="#tuesday-chicken-salad">chicken salad</a>.</li>
-              <li>If the carcass is not worth saving before travel, let it go. This is not a stock week.</li>
-            </ol>
-          </div>
-        </details>
-
-        <details class="recipe prep-recipe" id="monday-rib-prep" data-date="2026-07-06">
-          <summary>
-            <span class="summary-day">Monday prep</span>
-            <span class="summary-title">Pull rib meat for BBQ nachos</span>
-            <span class="summary-meta">10 min · clears July 4 leftovers</span>
-          </summary>
-          <div class="recipe-body">
-            <div class="recipe-note">
-              <strong>Leftover timing</strong>
-              Prioritize the ribs early in the week. Freeze anything that will not be eaten by Thursday.
-            </div>
-            <h3>Ingredients</h3>
-            <ul class="ingredients">
-              <li><span>Leftover smoked spare ribs</span></li>
-              <li><span>BBQ sauce</span><strong>optional</strong></li>
-              <li><span>Storage container or freezer bag</span></li>
-            </ul>
-            <h3>Do this</h3>
-            <ol class="steps">
-              <li>Pull a reasonable amount of meat from the bones. Chop any large pieces.</li>
-              <li>Keep enough chopped meat refrigerated for <a class="inline-link" href="#wednesday">Wednesday nachos</a>.</li>
-              <li>Freeze extra rib meat if it is obvious the adults will not finish it before the trip.</li>
-            </ol>
-          </div>
-        </details>
-
-        <details class="recipe" id="tuesday" data-date="2026-07-07">
+        <details class="recipe compact" id="tuesday" data-date="2026-07-14">
           <summary>
             <span class="summary-day">Tuesday</span>
-            <span class="summary-title">Quesadillas, ribs &amp; salad</span>
-            <span class="summary-meta">15 min active · split dinner</span>
+            <span class="summary-title">Bake leftovers</span>
+            <span class="summary-meta">10-15 min · reheat only</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Reserved rotisserie chicken pieces</span></li>
-              <li><span>Tortilla wraps</span><strong>a few</strong></li>
-              <li><span>Cheese</span></li>
-              <li><span>Leftover smoked spare ribs</span><strong>for adults</strong></li>
-              <li><span>Salad kit</span></li>
-              <li><span>Cucumbers, peppers, watermelon, plums, or grapes</span><strong>sides</strong></li>
-              <li><span>Salsa, ranch, BBQ sauce, or hot sauce</span><strong>optional</strong></li>
+              <li><span>Reserved broccoli rice sausage bake</span></li>
+              <li><span>Fruit</span></li>
+              <li><span>Cucumbers, peppers, or other raw vegetables</span></li>
+              <li><span>Hot sauce, mustard, or chili crisp</span><strong>for adults</strong></li>
             </ul>
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Make simple quesadillas with chicken and cheese. Cook in a skillet until crisp and melted, then cut into wedges.</li>
-              <li>Warm a portion of ribs gently, covered, with a spoonful of water or BBQ sauce if they seem dry.</li>
-              <li>Dress the salad kit and slice cucumbers or peppers.</li>
-              <li>Set fruit on the table and call it dinner. Adults can add hot sauce or extra BBQ sauce; kids can stay plain.</li>
+              <li>Reheat the reserved bake covered in the microwave or a 325°F oven until hot.</li>
+              <li>Put fruit and raw vegetables on the table while it reheats.</li>
+              <li>Keep the base meal mild. Adults can add heat or sharper condiments at the table.</li>
             </ol>
-            <p><a class="inline-link" href="#monday-chicken-prep">See Monday’s chicken prep</a></p>
+            <p><a class="inline-link" href="#monday">See Monday's bake instructions</a></p>
           </div>
         </details>
 
-        <details class="recipe prep-recipe" id="tuesday-chicken-salad" data-date="2026-07-07">
-          <summary>
-            <span class="summary-day">Tuesday prep</span>
-            <span class="summary-title">Mix chicken salad</span>
-            <span class="summary-meta">8 min · sandwiches or wraps</span>
-          </summary>
-          <div class="recipe-body">
-            <h3>Ingredients</h3>
-            <ul class="ingredients">
-              <li><span>Reserved rotisserie chicken, chopped</span></li>
-              <li><span>Mayo</span><strong>enough to bind</strong></li>
-              <li><span>Mustard, lemon juice, vinegar, or pickle juice</span><strong>small splash</strong></li>
-              <li><span>Cucumber or pepper, finely diced</span><strong>optional crunch</strong></li>
-              <li><span>Salt and pepper</span></li>
-              <li><span>Bread or wraps</span><strong>for serving</strong></li>
-            </ul>
-            <h3>Do this</h3>
-            <ol class="steps">
-              <li>Mix chicken with mayo, a little mustard or acid, salt, and pepper.</li>
-              <li>Fold in finely diced cucumber or pepper only if it sounds good; watery vegetables can also stay on the side.</li>
-              <li>Use for adult lunches, Thursday clean-out plates, or simple sandwiches.</li>
-            </ol>
-          </div>
-        </details>
-
-        <details class="recipe" id="wednesday" data-date="2026-07-08">
+        <details class="recipe" id="wednesday" data-date="2026-07-15">
           <summary>
             <span class="summary-day">Wednesday</span>
-            <span class="summary-title">BBQ rib nachos</span>
-            <span class="summary-meta">15 min active · sheet pan or plates</span>
+            <span class="summary-title">Meatballs, pasta &amp; salad</span>
+            <span class="summary-meta">20 min active · Costco shortcut</span>
           </summary>
           <div class="recipe-body">
-            <div class="recipe-note">
-              <strong>Fallback</strong>
-              If nachos are not the mood, put the same chopped rib meat over rice with peppers and cucumbers.
-            </div>
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Tortilla chips</span></li>
-              <li><span>Chopped smoked rib meat</span></li>
-              <li><span>Cheese, shredded or chopped small</span></li>
-              <li><span>Peppers, diced</span></li>
-              <li><span>BBQ sauce</span><strong>optional drizzle</strong></li>
-              <li><span>Cucumbers, watermelon, plums, or grapes</span><strong>sides</strong></li>
-              <li><span>Salsa, sour cream, hot sauce, or pickles</span><strong>optional</strong></li>
+              <li><span>Costco meatballs</span><strong>enough for dinner</strong></li>
+              <li><span>Jarred marinara</span><strong>1 jar</strong></li>
+              <li><span>Pasta</span><strong>1 lb</strong></li>
+              <li><span>Bagged salad or salad kit</span></li>
+              <li><span>Steam-in-bag broccoli</span><strong>optional if salad is not enough</strong></li>
+              <li><span>Parmesan, red pepper flakes, or hot sauce</span><strong>optional</strong></li>
             </ul>
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Heat oven to 375°F, or use the microwave for individual kid plates.</li>
-              <li>Spread chips on a sheet pan. Scatter cheese, chopped rib meat, and peppers over the top.</li>
-              <li>Bake until the cheese melts and the rib meat is hot, about 6–8 minutes.</li>
-              <li>Drizzle a little BBQ sauce over adult portions if wanted. Keep kid portions plainer.</li>
-              <li>Serve with cucumbers and fruit so the whole thing does not become just chips for dinner.</li>
+              <li>Warm meatballs in marinara in a covered pot until hot.</li>
+              <li>Boil pasta, drain, and toss with enough sauce to keep it from sticking.</li>
+              <li>Serve meatballs and pasta with salad or broccoli. Put adult heat and extra cheese on the table.</li>
+              <li>Save extra meatballs for Saturday quesadillas or lunches if there are enough.</li>
             </ol>
-            <p><a class="inline-link" href="#monday-rib-prep">See Monday’s rib prep</a></p>
           </div>
         </details>
 
-        <details class="recipe compact" id="thursday" data-date="2026-07-09">
+        <details class="recipe" id="thursday" data-date="2026-07-16">
           <summary>
             <span class="summary-day">Thursday</span>
-            <span class="summary-title">Clean-out plates</span>
-            <span class="summary-meta">10–15 min · freezer check before travel</span>
+            <span class="summary-title">Tacos or quesadillas</span>
+            <span class="summary-meta">15-20 min active · stovetop only</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Chicken salad</span></li>
-              <li><span>Bread or remaining wraps</span></li>
-              <li><span>Remaining ribs or hot dogs</span></li>
-              <li><span>Watermelon, plums, and grapes</span></li>
-              <li><span>Cucumbers and peppers</span></li>
-              <li><span>Sunbutter and jelly sandwich supplies</span><strong>for camp lunches</strong></li>
+              <li><span>Prepared carnitas, pulled pork, or plain ground beef</span></li>
+              <li><span>Tortillas</span></li>
+              <li><span>Shredded cheese</span></li>
+              <li><span>Cucumbers, peppers, fruit, or salad kit</span><strong>sides</strong></li>
+              <li><span>Salsa, sour cream, Greek yogurt, hot sauce, or pickled jalapenos</span><strong>optional</strong></li>
             </ul>
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Set out chicken salad sandwiches or wraps, fruit, cucumbers, and peppers.</li>
-              <li>Use remaining hot dogs or ribs only if they are still appealing and safely stored.</li>
-              <li>Freeze any rib meat that will not be eaten before leaving Friday.</li>
-              <li>For camp lunches, keep it simple: sunbutter and jelly, fruit, cucumber or pepper strips, and a snack.</li>
+              <li>Warm the protein in a skillet. Keep seasoning mild for the kids.</li>
+              <li>For tacos, warm tortillas and let everyone build plates. For quesadillas, use cheese plus a small amount of meat so they hold together.</li>
+              <li>Serve with raw vegetables and fruit. Adult toppings can do the interesting work.</li>
+              <li>Save extra meat or cheese for Saturday's backup dinner.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="recipe compact" id="friday" data-date="2026-07-17">
+          <summary>
+            <span class="summary-day">Friday</span>
+            <span class="summary-title">Eat out or takeout</span>
+            <span class="summary-meta">No cooking · default off night</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>Keep Friday as the no-cooking night unless there is a strong reason to use leftovers.</li>
+              <li>If leftovers need attention, freeze meat or bake portions before ordering food.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="recipe compact" id="saturday" data-date="2026-07-18">
+          <summary>
+            <span class="summary-day">Saturday</span>
+            <span class="summary-title">Backup easy night</span>
+            <span class="summary-meta">10-20 min · use leftovers or freezer food</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Leftover tortillas, cheese, meatballs, taco meat, or sausage</span></li>
+              <li><span>Frozen pizza, chicken nuggets, or another backup</span></li>
+              <li><span>Broccoli, fruit, cucumbers, or peppers</span></li>
+            </ul>
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>If leftovers look useful, make quick quesadillas or plates with raw vegetables and fruit.</li>
+              <li>If everyone is done with leftovers, use the freezer backup and steam broccoli on the side.</li>
+              <li>Freeze or discard anything that should not roll into the next week.</li>
             </ol>
           </div>
         </details>
@@ -289,10 +255,11 @@
               <span class="eyebrow">Earlier menus</span>
               <span class="archive-title" id="archive-title">Past weeks</span>
             </span>
-            <span class="archive-count">2 weeks</span>
+            <span class="archive-count">3 weeks</span>
           </summary>
-          <p><a class="inline-link" href="archive/2026-06-18-to-2026-06-24.html">June 18–24, 2026</a></p>
-          <p><a class="inline-link" href="archive/2026-06-11-to-2026-06-17.html">June 11–17, 2026</a></p>
+          <p><a class="inline-link" href="archive/2026-07-06-to-2026-07-09.html">July 6-9, 2026</a></p>
+          <p><a class="inline-link" href="archive/2026-06-18-to-2026-06-24.html">June 18-24, 2026</a></p>
+          <p><a class="inline-link" href="archive/2026-06-11-to-2026-06-17.html">June 11-17, 2026</a></p>
         </details>
       </section>
     </main>
