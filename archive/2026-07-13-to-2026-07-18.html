@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbfaf7">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Meal Plan">
+    <meta name="description" content="The Forster family meal plan for the week.">
+    <title>Meal Plan · July 13-18</title>
+    <link rel="icon" href="../icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Forster family</p>
+        <h1>Meal plan</h1>
+        <p class="week-dates">July 13-18, 2026</p>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="week-overview">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">New job week</p>
+            <h2 id="week-overview">At a glance</h2>
+          </div>
+          <p class="section-note">Costco run</p>
+        </div>
+
+        <nav class="day-list" aria-label="Jump to a day's meal">
+          <a class="day-row" data-date="2026-07-13" href="#monday">
+            <span class="day-name">Mon</span>
+            <span class="day-details">
+              <span class="day-meal">Cheesy broccoli rice bake</span>
+              <span class="day-timing"><strong>Cook once</strong> · sets up Tuesday</span>
+            </span>
+            <span class="day-action cook">Cook</span>
+          </a>
+          <a class="day-row" data-date="2026-07-14" href="#tuesday">
+            <span class="day-name">Tue</span>
+            <span class="day-details">
+              <span class="day-meal">Bake leftovers</span>
+              <span class="day-timing"><strong>Reheat</strong> · fruit and raw veg</span>
+            </span>
+            <span class="day-action">Easy</span>
+          </a>
+          <a class="day-row" data-date="2026-07-15" href="#wednesday">
+            <span class="day-name">Wed</span>
+            <span class="day-details">
+              <span class="day-meal">Meatballs, pasta &amp; salad</span>
+              <span class="day-timing"><strong>Shortcut dinner</strong> · sauce from a jar</span>
+            </span>
+            <span class="day-action cook">Heat</span>
+          </a>
+          <a class="day-row" data-date="2026-07-16" href="#thursday">
+            <span class="day-name">Thu</span>
+            <span class="day-details">
+              <span class="day-meal">Tacos or quesadillas</span>
+              <span class="day-timing"><strong>Stovetop only</strong> · Costco protein</span>
+            </span>
+            <span class="day-action">Easy</span>
+          </a>
+          <a class="day-row" data-date="2026-07-17" href="#friday">
+            <span class="day-name">Fri</span>
+            <span class="day-details">
+              <span class="day-meal">Eat out or takeout</span>
+              <span class="day-timing"><strong>No cooking</strong> · protect the week</span>
+            </span>
+            <span class="day-action">Off</span>
+          </a>
+          <a class="day-row" data-date="2026-07-18" href="#saturday">
+            <span class="day-name">Sat</span>
+            <span class="day-details">
+              <span class="day-meal">Backup easy night</span>
+              <span class="day-timing"><strong>Use what is left</strong> · or freezer fallback</span>
+            </span>
+            <span class="day-action">Flex</span>
+          </a>
+        </nav>
+      </section>
+
+      <section class="recipes" aria-labelledby="recipes-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Cook from here</p>
+            <h2 id="recipes-title">Recipes &amp; reheats</h2>
+          </div>
+          <button class="text-button" id="collapse-button" type="button">Collapse all</button>
+        </div>
+        <button class="wake-button" id="wake-button" type="button" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M12 3v2m6.36.64-1.42 1.42M21 12h-2M5 12H3m4.06-4.94L5.64 5.64M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm0 11v2m4.94-4.06 1.42 1.42m-11.3-1.42-1.42 1.42"/>
+          </svg>
+          <span>Keep awake</span>
+        </button>
+
+        <details class="recipe" id="monday" data-date="2026-07-13" open>
+          <summary>
+            <span class="summary-day">Monday</span>
+            <span class="summary-title">Cheesy broccoli rice sausage bake</span>
+            <span class="summary-meta">25-30 min active · one 9x13 pan</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">
+              <strong>Goal</strong>
+              Make one low-drama dinner after the Costco run and protect enough leftovers for Tuesday.
+            </div>
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Mild chicken sausage or smoked sausage</span><strong>1 lb, sliced</strong></li>
+              <li><span>Cooked rice</span><strong>5-6 cups</strong></li>
+              <li><span>Broccoli florets</span><strong>4-5 cups</strong></li>
+              <li><span>Shredded cheddar or Mexican-blend cheese</span><strong>2 cups</strong></li>
+              <li><span>Cream of chicken soup, evaporated milk, or easy cheese sauce</span><strong>about 1 1/2 cups</strong></li>
+              <li><span>Milk or broth</span><strong>1/2 cup</strong></li>
+              <li><span>Garlic powder, salt, and pepper</span></li>
+              <li><span>Buttered breadcrumbs, crushed crackers, or extra cheese</span><strong>optional topping</strong></li>
+            </ul>
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>Heat oven to 375°F. Grease a 9x13-inch baking dish.</li>
+              <li>Steam or microwave fresh broccoli for 2-3 minutes, just until bright green. If using frozen broccoli, thaw enough that it will not waterlog the bake.</li>
+              <li>Brown sliced sausage in a skillet for 4-6 minutes if there is energy for it. Skip this if the night needs to stay moving.</li>
+              <li>Mix rice, broccoli, sausage, creamy binder, milk or broth, garlic powder, salt, pepper, and 1 1/2 cups cheese in the baking dish or a large bowl.</li>
+              <li>Spread evenly, top with the remaining cheese and optional crumbs, then bake uncovered for 20-25 minutes until hot and bubbling.</li>
+              <li>Before serving, put Tuesday's portion in a container so the leftovers survive dinner.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="recipe compact" id="tuesday" data-date="2026-07-14">
+          <summary>
+            <span class="summary-day">Tuesday</span>
+            <span class="summary-title">Bake leftovers</span>
+            <span class="summary-meta">10-15 min · reheat only</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Reserved broccoli rice sausage bake</span></li>
+              <li><span>Fruit</span></li>
+              <li><span>Cucumbers, peppers, or other raw vegetables</span></li>
+              <li><span>Hot sauce, mustard, or chili crisp</span><strong>for adults</strong></li>
+            </ul>
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>Reheat the reserved bake covered in the microwave or a 325°F oven until hot.</li>
+              <li>Put fruit and raw vegetables on the table while it reheats.</li>
+              <li>Keep the base meal mild. Adults can add heat or sharper condiments at the table.</li>
+            </ol>
+            <p><a class="inline-link" href="#monday">See Monday's bake instructions</a></p>
+          </div>
+        </details>
+
+        <details class="recipe" id="wednesday" data-date="2026-07-15">
+          <summary>
+            <span class="summary-day">Wednesday</span>
+            <span class="summary-title">Meatballs, pasta &amp; salad</span>
+            <span class="summary-meta">20 min active · Costco shortcut</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Costco meatballs</span><strong>enough for dinner</strong></li>
+              <li><span>Jarred marinara</span><strong>1 jar</strong></li>
+              <li><span>Pasta</span><strong>1 lb</strong></li>
+              <li><span>Bagged salad or salad kit</span></li>
+              <li><span>Steam-in-bag broccoli</span><strong>optional if salad is not enough</strong></li>
+              <li><span>Parmesan, red pepper flakes, or hot sauce</span><strong>optional</strong></li>
+            </ul>
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>Warm meatballs in marinara in a covered pot until hot.</li>
+              <li>Boil pasta, drain, and toss with enough sauce to keep it from sticking.</li>
+              <li>Serve meatballs and pasta with salad or broccoli. Put adult heat and extra cheese on the table.</li>
+              <li>Save extra meatballs for Saturday quesadillas or lunches if there are enough.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="recipe" id="thursday" data-date="2026-07-16">
+          <summary>
+            <span class="summary-day">Thursday</span>
+            <span class="summary-title">Tacos or quesadillas</span>
+            <span class="summary-meta">15-20 min active · stovetop only</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Prepared carnitas, pulled pork, or plain ground beef</span></li>
+              <li><span>Tortillas</span></li>
+              <li><span>Shredded cheese</span></li>
+              <li><span>Cucumbers, peppers, fruit, or salad kit</span><strong>sides</strong></li>
+              <li><span>Salsa, sour cream, Greek yogurt, hot sauce, or pickled jalapenos</span><strong>optional</strong></li>
+            </ul>
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>Warm the protein in a skillet. Keep seasoning mild for the kids.</li>
+              <li>For tacos, warm tortillas and let everyone build plates. For quesadillas, use cheese plus a small amount of meat so they hold together.</li>
+              <li>Serve with raw vegetables and fruit. Adult toppings can do the interesting work.</li>
+              <li>Save extra meat or cheese for Saturday's backup dinner.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="recipe compact" id="friday" data-date="2026-07-17">
+          <summary>
+            <span class="summary-day">Friday</span>
+            <span class="summary-title">Eat out or takeout</span>
+            <span class="summary-meta">No cooking · default off night</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>Keep Friday as the no-cooking night unless there is a strong reason to use leftovers.</li>
+              <li>If leftovers need attention, freeze meat or bake portions before ordering food.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="recipe compact" id="saturday" data-date="2026-07-18">
+          <summary>
+            <span class="summary-day">Saturday</span>
+            <span class="summary-title">Backup easy night</span>
+            <span class="summary-meta">10-20 min · use leftovers or freezer food</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Leftover tortillas, cheese, meatballs, taco meat, or sausage</span></li>
+              <li><span>Frozen pizza, chicken nuggets, or another backup</span></li>
+              <li><span>Broccoli, fruit, cucumbers, or peppers</span></li>
+            </ul>
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>If leftovers look useful, make quick quesadillas or plates with raw vegetables and fruit.</li>
+              <li>If everyone is done with leftovers, use the freezer backup and steam broccoli on the side.</li>
+              <li>Freeze or discard anything that should not roll into the next week.</li>
+            </ol>
+          </div>
+        </details>
+      </section>
+
+      <section class="archive-section" aria-labelledby="archive-title">
+        <details class="archive">
+          <summary>
+            <span>
+              <span class="eyebrow">Earlier menus</span>
+              <span class="archive-title" id="archive-title">Past weeks</span>
+            </span>
+            <span class="archive-count">3 weeks</span>
+          </summary>
+          <p><a class="inline-link" href="2026-07-06-to-2026-07-09.html">July 6-9, 2026</a></p>
+          <p><a class="inline-link" href="2026-06-18-to-2026-06-24.html">June 18-24, 2026</a></p>
+          <p><a class="inline-link" href="2026-06-11-to-2026-06-17.html">June 11-17, 2026</a></p>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made for weeknight cooking.</p>
+      <a href="#week-overview">Back to top</a>
+    </footer>
+  </body>
+</html>

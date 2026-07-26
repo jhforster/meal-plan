@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="Meal Plan">
     <meta name="description" content="The Forster family meal plan for the week.">
-    <title>Meal Plan · July 13-18</title>
+    <title>Meal Plan · July 26-31</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
@@ -20,7 +20,7 @@
       <div>
         <p class="eyebrow">Forster family</p>
         <h1>Meal plan</h1>
-        <p class="week-dates">July 13-18, 2026</p>
+        <p class="week-dates">July 26-31, 2026</p>
       </div>
     </header>
 
@@ -28,60 +28,61 @@
       <section aria-labelledby="week-overview">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">New job week</p>
+            <p class="eyebrow">Flexible week</p>
             <h2 id="week-overview">At a glance</h2>
           </div>
-          <p class="section-note">Costco run</p>
+          <p class="section-note">Prep Sunday · Friday out</p>
         </div>
 
         <nav class="day-list" aria-label="Jump to a day's meal">
-          <a class="day-row" data-date="2026-07-13" href="#monday">
+          <div class="day-row" data-date="2026-07-26">
+            <span class="day-name">Sun</span>
+            <span class="day-details">
+              <a class="day-meal day-meal-link" href="#sunday">Pulled-pork nachos</a>
+              <span class="day-timing"><strong>Easy dinner</strong> · 15-20 min active</span>
+              <a class="day-extra" href="#sunday-pasta-prep"><strong>Also:</strong> prep Monday &amp; Wednesday pasta · 25-30 min</a>
+            </span>
+            <span class="day-action cook">Prep</span>
+          </div>
+          <a class="day-row" data-date="2026-07-27" href="#monday">
             <span class="day-name">Mon</span>
             <span class="day-details">
-              <span class="day-meal">Cheesy broccoli rice bake</span>
-              <span class="day-timing"><strong>Cook once</strong> · sets up Tuesday</span>
+              <span class="day-meal">Creamy lemon-basil meatball fusilli</span>
+              <span class="day-timing"><strong>Reheat</strong> · prepped Sunday</span>
+            </span>
+            <span class="day-action">Easy</span>
+          </a>
+          <a class="day-row" data-date="2026-07-28" href="#tuesday">
+            <span class="day-name">Tue</span>
+            <span class="day-details">
+              <span class="day-meal">Sausage &amp; sweet-potato tray bake</span>
+              <span class="day-timing"><strong>Only weeknight cook</strong> · two sheet pans</span>
             </span>
             <span class="day-action cook">Cook</span>
           </a>
-          <a class="day-row" data-date="2026-07-14" href="#tuesday">
-            <span class="day-name">Tue</span>
-            <span class="day-details">
-              <span class="day-meal">Bake leftovers</span>
-              <span class="day-timing"><strong>Reheat</strong> · fruit and raw veg</span>
-            </span>
-            <span class="day-action">Easy</span>
-          </a>
-          <a class="day-row" data-date="2026-07-15" href="#wednesday">
+          <a class="day-row" data-date="2026-07-29" href="#wednesday">
             <span class="day-name">Wed</span>
             <span class="day-details">
-              <span class="day-meal">Meatballs, pasta &amp; salad</span>
-              <span class="day-timing"><strong>Shortcut dinner</strong> · sauce from a jar</span>
-            </span>
-            <span class="day-action cook">Heat</span>
-          </a>
-          <a class="day-row" data-date="2026-07-16" href="#thursday">
-            <span class="day-name">Thu</span>
-            <span class="day-details">
-              <span class="day-meal">Tacos or quesadillas</span>
-              <span class="day-timing"><strong>Stovetop only</strong> · Costco protein</span>
+              <span class="day-meal">Creamy meatball fusilli leftovers</span>
+              <span class="day-timing"><strong>Reheat</strong> · salad or raw vegetables</span>
             </span>
             <span class="day-action">Easy</span>
           </a>
-          <a class="day-row" data-date="2026-07-17" href="#friday">
+          <a class="day-row" data-date="2026-07-30" href="#thursday">
+            <span class="day-name">Thu</span>
+            <span class="day-details">
+              <span class="day-meal">Charcuterie picnic plates</span>
+              <span class="day-timing"><strong>Assembly only</strong> · use produce</span>
+            </span>
+            <span class="day-action">Easy</span>
+          </a>
+          <a class="day-row" data-date="2026-07-31" href="#friday">
             <span class="day-name">Fri</span>
             <span class="day-details">
               <span class="day-meal">Eat out or takeout</span>
-              <span class="day-timing"><strong>No cooking</strong> · protect the week</span>
+              <span class="day-timing"><strong>No cooking</strong></span>
             </span>
             <span class="day-action">Off</span>
-          </a>
-          <a class="day-row" data-date="2026-07-18" href="#saturday">
-            <span class="day-name">Sat</span>
-            <span class="day-details">
-              <span class="day-meal">Backup easy night</span>
-              <span class="day-timing"><strong>Use what is left</strong> · or freezer fallback</span>
-            </span>
-            <span class="day-action">Flex</span>
           </a>
         </nav>
       </section>
@@ -101,116 +102,181 @@
           <span>Keep awake</span>
         </button>
 
-        <details class="recipe" id="monday" data-date="2026-07-13" open>
+        <details class="recipe" id="sunday" data-date="2026-07-26" open>
           <summary>
-            <span class="summary-day">Monday</span>
-            <span class="summary-title">Cheesy broccoli rice sausage bake</span>
-            <span class="summary-meta">25-30 min active · one 9x13 pan</span>
+            <span class="summary-day">Sunday</span>
+            <span class="summary-title">Pulled-pork nachos</span>
+            <span class="summary-meta">15-20 min active · one large sheet pan</span>
           </summary>
           <div class="recipe-body">
             <div class="recipe-note">
-              <strong>Goal</strong>
-              Make one low-drama dinner after the Costco run and protect enough leftovers for Tuesday.
+              <strong>Keep dinner easy</strong>
+              Reserve extra pulled pork for lunches before building the nachos.
             </div>
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Mild chicken sausage or smoked sausage</span><strong>1 lb, sliced</strong></li>
-              <li><span>Cooked rice</span><strong>5-6 cups</strong></li>
-              <li><span>Broccoli florets</span><strong>4-5 cups</strong></li>
-              <li><span>Shredded cheddar or Mexican-blend cheese</span><strong>2 cups</strong></li>
-              <li><span>Cream of chicken soup, evaporated milk, or easy cheese sauce</span><strong>about 1 1/2 cups</strong></li>
-              <li><span>Milk or broth</span><strong>1/2 cup</strong></li>
-              <li><span>Garlic powder, salt, and pepper</span></li>
-              <li><span>Buttered breadcrumbs, crushed crackers, or extra cheese</span><strong>optional topping</strong></li>
+              <li><span>Tortilla chips</span><strong>10-12 oz</strong></li>
+              <li><span>Cooked pulled pork</span><strong>about 1 lb</strong></li>
+              <li><span>Shredded cheese</span><strong>2-3 cups</strong></li>
+              <li><span>Black beans</span><strong>1 can, drained and rinsed</strong></li>
+              <li><span>Corn</span><strong>1 can, drained, or 1 1/2 cups frozen</strong></li>
+              <li><span>Bell pepper</span><strong>1, diced</strong></li>
+              <li><span>Sour cream or Greek yogurt</span><strong>for serving</strong></li>
+              <li><span>Salsa, avocado, lime, hot sauce, or jalapeños</span><strong>optional</strong></li>
             </ul>
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Heat oven to 375°F. Grease a 9x13-inch baking dish.</li>
-              <li>Steam or microwave fresh broccoli for 2-3 minutes, just until bright green. If using frozen broccoli, thaw enough that it will not waterlog the bake.</li>
-              <li>Brown sliced sausage in a skillet for 4-6 minutes if there is energy for it. Skip this if the night needs to stay moving.</li>
-              <li>Mix rice, broccoli, sausage, creamy binder, milk or broth, garlic powder, salt, pepper, and 1 1/2 cups cheese in the baking dish or a large bowl.</li>
-              <li>Spread evenly, top with the remaining cheese and optional crumbs, then bake uncovered for 20-25 minutes until hot and bubbling.</li>
-              <li>Before serving, put Tuesday's portion in a container so the leftovers survive dinner.</li>
+              <li>Heat oven to 400°F. Line a large rimmed sheet pan.</li>
+              <li>Warm the pulled pork briefly if it is cold and firm. Reserve any pork meant for lunches now.</li>
+              <li>Spread half the chips on the pan. Add half the pork, beans, corn, pepper, and cheese; repeat the layers.</li>
+              <li>Bake for 8-12 minutes, until the cheese melts and the edges are crisp.</li>
+              <li>Serve mild for the kids. Put sour cream and adult toppings on the table.</li>
             </ol>
           </div>
         </details>
 
-        <details class="recipe compact" id="tuesday" data-date="2026-07-14">
+        <details class="recipe prep-recipe" id="sunday-pasta-prep" data-date="2026-07-26">
+          <summary>
+            <span class="summary-day">Sunday prep</span>
+            <span class="summary-title">Creamy meatball fusilli for Monday &amp; Wednesday</span>
+            <span class="summary-meta">25-30 min active · two smaller dishes</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">
+              <strong>Future-meal prep</strong>
+              Make the sauce deliberately loose, then divide the pasta before baking so both reheat nights are protected.
+            </div>
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Prepared meatballs</span><strong>1½ lb / 20-24 small</strong></li>
+              <li><span>Fusilli</span><strong>1 lb</strong></li>
+              <li><span>Olive oil</span><strong>1 tbsp</strong></li>
+              <li><span>Onion</span><strong>1 small, finely chopped</strong></li>
+              <li><span>Garlic</span><strong>3 cloves, minced</strong></li>
+              <li><span>Cream cheese</span><strong>8 oz</strong></li>
+              <li><span>Milk</span><strong>2 cups</strong></li>
+              <li><span>Parmesan</span><strong>1 cup grated, divided</strong></li>
+              <li><span>Frozen peas</span><strong>1 cup</strong></li>
+              <li><span>Baby spinach</span><strong>5 oz, roughly chopped</strong></li>
+              <li><span>Lemon</span><strong>zest and juice of 1</strong></li>
+              <li><span>Fresh basil</span><strong>1 loosely packed cup, torn</strong></li>
+              <li><span>Reserved pasta water</span><strong>about 1 cup</strong></li>
+              <li><span>Salt and black pepper</span></li>
+            </ul>
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>Heat oven to 400°F. Lightly grease two 8-inch square dishes or similarly sized baking dishes.</li>
+              <li>If the meatballs are raw, brown and cook them through according to their package or recipe. If already cooked, warm them in the sauce later.</li>
+              <li>Boil fusilli in salted water for 3-4 minutes less than the package time. Reserve 1 cup pasta water, then drain.</li>
+              <li>Meanwhile, soften onion in oil for 5-6 minutes. Add garlic for 30 seconds. Lower the heat and whisk in cream cheese, milk, 3/4 cup Parmesan, and enough pasta water to make a loose sauce.</li>
+              <li>Fold in peas and spinach until the spinach begins to wilt. Add lemon zest, half the lemon juice, most of the basil, meatballs, and pasta. Taste; add salt, pepper, or the remaining lemon juice as needed.</li>
+              <li>Divide between the two dishes. Top with remaining Parmesan and bake 15-20 minutes, until bubbling but still saucy.</li>
+              <li>Cool both dishes. Label one Monday and one Wednesday, cover, and refrigerate. Save a little basil separately for Monday if practical.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="recipe compact" id="monday" data-date="2026-07-27">
+          <summary>
+            <span class="summary-day">Monday</span>
+            <span class="summary-title">Creamy lemon-basil meatball fusilli</span>
+            <span class="summary-meta">5-10 min active · reheat only</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Monday meatball fusilli dish</span><strong>prepared Sunday</strong></li>
+              <li><span>Milk</span><strong>small splash if needed</strong></li>
+              <li><span>Reserved basil, Parmesan, or lemon</span><strong>optional finish</strong></li>
+              <li><span>Salad or raw vegetables</span><strong>optional side</strong></li>
+            </ul>
+            <h3>Do this</h3>
+            <ol class="steps">
+              <li>Add a splash of milk if the pasta looks tight. Cover and reheat in a 325°F oven or microwave individual portions until hot.</li>
+              <li>Finish with reserved basil and a squeeze of lemon if it needs brightness.</li>
+            </ol>
+            <p><a class="inline-link" href="#sunday-pasta-prep">See Sunday’s pasta prep</a></p>
+          </div>
+        </details>
+
+        <details class="recipe" id="tuesday" data-date="2026-07-28">
           <summary>
             <span class="summary-day">Tuesday</span>
-            <span class="summary-title">Bake leftovers</span>
-            <span class="summary-meta">10-15 min · reheat only</span>
+            <span class="summary-title">Sausage &amp; sweet-potato tray bake</span>
+            <span class="summary-meta">15-20 min active · two sheet pans</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Reserved broccoli rice sausage bake</span></li>
-              <li><span>Fruit</span></li>
-              <li><span>Cucumbers, peppers, or other raw vegetables</span></li>
-              <li><span>Hot sauce, mustard, or chili crisp</span><strong>for adults</strong></li>
+              <li><span>Mild sausages</span><strong>8-10 links / about 1 1/2 lb</strong></li>
+              <li><span>Sweet potatoes</span><strong>2, cut into 3/4-inch pieces</strong></li>
+              <li><span>Carrots</span><strong>4 large, cut into thick coins</strong></li>
+              <li><span>Onion</span><strong>1 large, cut into wedges</strong></li>
+              <li><span>Broccoli</span><strong>1 large head, cut into florets</strong></li>
+              <li><span>Olive oil</span><strong>3 tbsp</strong></li>
+              <li><span>Garlic powder and dried oregano</span><strong>1 tsp each</strong></li>
+              <li><span>Salt and black pepper</span></li>
+              <li><span>Mustard, barbecue sauce, or lemon</span><strong>optional at the table</strong></li>
             </ul>
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Reheat the reserved bake covered in the microwave or a 325°F oven until hot.</li>
-              <li>Put fruit and raw vegetables on the table while it reheats.</li>
-              <li>Keep the base meal mild. Adults can add heat or sharper condiments at the table.</li>
+              <li>Heat oven to 425°F. Put racks in the upper and lower thirds.</li>
+              <li>Toss sweet potatoes, carrots, and onion with 2 tbsp oil and the seasonings. Spread across two rimmed sheet pans with room between pieces.</li>
+              <li>Add sausages and roast for 20 minutes. Rotate the pans and turn the sausages.</li>
+              <li>Toss broccoli with the remaining oil, add it to the pans, and roast 15-20 minutes more until the vegetables brown and the sausages are cooked through.</li>
+              <li>Serve with a bright or sharp condiment at the table. Keep the base seasoning mild.</li>
             </ol>
-            <p><a class="inline-link" href="#monday">See Monday's bake instructions</a></p>
           </div>
         </details>
 
-        <details class="recipe" id="wednesday" data-date="2026-07-15">
+        <details class="recipe compact" id="wednesday" data-date="2026-07-29">
           <summary>
             <span class="summary-day">Wednesday</span>
-            <span class="summary-title">Meatballs, pasta &amp; salad</span>
-            <span class="summary-meta">20 min active · Costco shortcut</span>
+            <span class="summary-title">Creamy meatball fusilli leftovers</span>
+            <span class="summary-meta">5-10 min active · reheat only</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Costco meatballs</span><strong>enough for dinner</strong></li>
-              <li><span>Jarred marinara</span><strong>1 jar</strong></li>
-              <li><span>Pasta</span><strong>1 lb</strong></li>
-              <li><span>Bagged salad or salad kit</span></li>
-              <li><span>Steam-in-bag broccoli</span><strong>optional if salad is not enough</strong></li>
-              <li><span>Parmesan, red pepper flakes, or hot sauce</span><strong>optional</strong></li>
+              <li><span>Wednesday meatball fusilli dish</span><strong>prepared Sunday</strong></li>
+              <li><span>Milk</span><strong>small splash if needed</strong></li>
+              <li><span>Bagged salad, cucumber, carrots, or celery</span><strong>side</strong></li>
             </ul>
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Warm meatballs in marinara in a covered pot until hot.</li>
-              <li>Boil pasta, drain, and toss with enough sauce to keep it from sticking.</li>
-              <li>Serve meatballs and pasta with salad or broccoli. Put adult heat and extra cheese on the table.</li>
-              <li>Save extra meatballs for Saturday quesadillas or lunches if there are enough.</li>
+              <li>Add a splash of milk, cover, and reheat in a 325°F oven or microwave individual portions until hot.</li>
+              <li>Serve with salad or raw vegetables to keep the plate fresh.</li>
             </ol>
+            <p><a class="inline-link" href="#sunday-pasta-prep">See Sunday’s pasta prep</a></p>
           </div>
         </details>
 
-        <details class="recipe" id="thursday" data-date="2026-07-16">
+        <details class="recipe compact" id="thursday" data-date="2026-07-30">
           <summary>
             <span class="summary-day">Thursday</span>
-            <span class="summary-title">Tacos or quesadillas</span>
-            <span class="summary-meta">15-20 min active · stovetop only</span>
+            <span class="summary-title">Charcuterie picnic plates</span>
+            <span class="summary-meta">10 min active · assembly only</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Prepared carnitas, pulled pork, or plain ground beef</span></li>
-              <li><span>Tortillas</span></li>
-              <li><span>Shredded cheese</span></li>
-              <li><span>Cucumbers, peppers, fruit, or salad kit</span><strong>sides</strong></li>
-              <li><span>Salsa, sour cream, Greek yogurt, hot sauce, or pickled jalapenos</span><strong>optional</strong></li>
+              <li><span>Assorted cured meats and cheeses</span></li>
+              <li><span>Crackers</span></li>
+              <li><span>Cucumber and remaining bell pepper</span><strong>sliced</strong></li>
+              <li><span>Carrots and celery</span><strong>cut into sticks</strong></li>
+              <li><span>Fruit</span></li>
+              <li><span>Mustard, pickles, or dip</span><strong>optional</strong></li>
             </ul>
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Warm the protein in a skillet. Keep seasoning mild for the kids.</li>
-              <li>For tacos, warm tortillas and let everyone build plates. For quesadillas, use cheese plus a small amount of meat so they hold together.</li>
-              <li>Serve with raw vegetables and fruit. Adult toppings can do the interesting work.</li>
-              <li>Save extra meat or cheese for Saturday's backup dinner.</li>
+              <li>Arrange meats, cheeses, crackers, vegetables, and fruit on one board or individual plates.</li>
+              <li>Keep stronger cured meats separate from the simplest kid options.</li>
+              <li>Use up cut produce that should not roll into the weekend.</li>
             </ol>
           </div>
         </details>
 
-        <details class="recipe compact" id="friday" data-date="2026-07-17">
+        <details class="recipe compact" id="friday" data-date="2026-07-31">
           <summary>
             <span class="summary-day">Friday</span>
             <span class="summary-title">Eat out or takeout</span>
@@ -219,30 +285,8 @@
           <div class="recipe-body">
             <h3>Do this</h3>
             <ol class="steps">
-              <li>Keep Friday as the no-cooking night unless there is a strong reason to use leftovers.</li>
-              <li>If leftovers need attention, freeze meat or bake portions before ordering food.</li>
-            </ol>
-          </div>
-        </details>
-
-        <details class="recipe compact" id="saturday" data-date="2026-07-18">
-          <summary>
-            <span class="summary-day">Saturday</span>
-            <span class="summary-title">Backup easy night</span>
-            <span class="summary-meta">10-20 min · use leftovers or freezer food</span>
-          </summary>
-          <div class="recipe-body">
-            <h3>Ingredients</h3>
-            <ul class="ingredients">
-              <li><span>Leftover tortillas, cheese, meatballs, taco meat, or sausage</span></li>
-              <li><span>Frozen pizza, chicken nuggets, or another backup</span></li>
-              <li><span>Broccoli, fruit, cucumbers, or peppers</span></li>
-            </ul>
-            <h3>Do this</h3>
-            <ol class="steps">
-              <li>If leftovers look useful, make quick quesadillas or plates with raw vegetables and fruit.</li>
-              <li>If everyone is done with leftovers, use the freezer backup and steam broccoli on the side.</li>
-              <li>Freeze or discard anything that should not roll into the next week.</li>
+              <li>Keep Friday as the no-cooking night.</li>
+              <li>Before ordering, freeze any remaining cooked food that should not carry into the weekend.</li>
             </ol>
           </div>
         </details>
@@ -255,8 +299,9 @@
               <span class="eyebrow">Earlier menus</span>
               <span class="archive-title" id="archive-title">Past weeks</span>
             </span>
-            <span class="archive-count">3 weeks</span>
+            <span class="archive-count">4 weeks</span>
           </summary>
+          <p><a class="inline-link" href="archive/2026-07-13-to-2026-07-18.html">July 13-18, 2026</a></p>
           <p><a class="inline-link" href="archive/2026-07-06-to-2026-07-09.html">July 6-9, 2026</a></p>
           <p><a class="inline-link" href="archive/2026-06-18-to-2026-06-24.html">June 18-24, 2026</a></p>
           <p><a class="inline-link" href="archive/2026-06-11-to-2026-06-17.html">June 11-17, 2026</a></p>
