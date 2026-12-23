@@ -7,20 +7,20 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="Meal Plan">
-    <meta name="description" content="The Forster family meal plan for the week.">
-    <title>Meal Plan · July 26-31</title>
+    <meta name="description" content="The Forster family meal plan for Christmas.">
+    <title>Meal Plan · December 23–25</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
   </head>
-  <body>
+  <body class="holiday">
     <header class="site-header">
       <div>
         <p class="eyebrow">Forster family</p>
-        <h1>Meal plan</h1>
-        <p class="week-dates">July 26-31, 2026</p>
+        <h1>Christmas kitchen</h1>
+        <p class="week-dates">December 23–25, 2026</p>
       </div>
     </header>
 
@@ -28,70 +28,57 @@
       <section aria-labelledby="week-overview">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">Flexible week</p>
+            <p class="eyebrow">Five adults · Three kids</p>
             <h2 id="week-overview">At a glance</h2>
           </div>
-          <p class="section-note">Prep Sunday · Friday out</p>
+          <p class="section-note">Hands-on times</p>
         </div>
 
-        <nav class="day-list" aria-label="Jump to a day's meal">
-          <div class="day-row" data-date="2026-07-26">
-            <span class="day-name">Sun</span>
-            <span class="day-details">
-              <a class="day-meal day-meal-link" href="#sunday">Pulled-pork nachos</a>
-              <span class="day-timing"><strong>Easy dinner</strong> · 15-20 min active</span>
-              <a class="day-extra" href="#sunday-pasta-prep"><strong>Also:</strong> prep Monday &amp; Wednesday pasta · 25-30 min</a>
-            </span>
-            <span class="day-action cook">Prep</span>
+        <nav class="day-list" aria-label="Christmas schedule">
+          <div class="day-row" data-date="2026-12-23">
+            <span class="day-name">Wed<br>23</span>
+            <div class="day-details">
+              <a href="#board"><span>Noon</span>Arrival board <small>· 20 min</small></a>
+              <a href="#dough"><span>1 pm</span>Pie crust &amp; streusel <small>· 20 min</small></a>
+              <a href="#snow"><span>2 pm</span>Almond snowballs <small>· 25 min</small></a>
+              <a href="#dressing"><span>3 pm</span>Friday’s cider dressing <small>· 5 min</small></a>
+            </div>
           </div>
-          <a class="day-row" data-date="2026-07-27" href="#monday">
-            <span class="day-name">Mon</span>
-            <span class="day-details">
-              <span class="day-meal">Creamy lemon-basil meatball fusilli</span>
-              <span class="day-timing"><strong>Reheat</strong> · prepped Sunday</span>
-            </span>
-            <span class="day-action">Easy</span>
-          </a>
-          <a class="day-row" data-date="2026-07-28" href="#tuesday">
-            <span class="day-name">Tue</span>
-            <span class="day-details">
-              <span class="day-meal">Sausage &amp; sweet-potato tray bake</span>
-              <span class="day-timing"><strong>Only weeknight cook</strong> · two sheet pans</span>
-            </span>
-            <span class="day-action cook">Cook</span>
-          </a>
-          <a class="day-row" data-date="2026-07-29" href="#wednesday">
-            <span class="day-name">Wed</span>
-            <span class="day-details">
-              <span class="day-meal">Creamy meatball fusilli leftovers</span>
-              <span class="day-timing"><strong>Reheat</strong> · salad or raw vegetables</span>
-            </span>
-            <span class="day-action">Easy</span>
-          </a>
-          <a class="day-row" data-date="2026-07-30" href="#thursday">
-            <span class="day-name">Thu</span>
-            <span class="day-details">
-              <span class="day-meal">Charcuterie picnic plates</span>
-              <span class="day-timing"><strong>Assembly only</strong> · use produce</span>
-            </span>
-            <span class="day-action">Easy</span>
-          </a>
-          <a class="day-row" data-date="2026-07-31" href="#friday">
-            <span class="day-name">Fri</span>
-            <span class="day-details">
-              <span class="day-meal">Eat out or takeout</span>
-              <span class="day-timing"><strong>No cooking</strong></span>
-            </span>
-            <span class="day-action">Off</span>
-          </a>
+          <div class="day-row" data-date="2026-12-24">
+            <span class="day-name">Thu<br>24</span>
+            <div class="day-details">
+              <a href="#cookies"><span>Morning</span>Family cookies <small>· Family recipe</small></a>
+              <a href="#pie"><span>11 am</span>Dutch apple pie <small>· 30 min</small></a>
+              <a href="#pasta"><span>2 pm</span>Assemble sausage rigatoni <small>· 30 min</small></a>
+              <a href="#bread"><span>3 pm</span>Croutons &amp; garlic butter <small>· 10 min</small></a>
+              <a href="#bake"><span>5 pm</span>Rigatoni, Caesar &amp; garlic bread <small>· 10 min</small></a>
+              <a href="#thaw"><span>Evening</span>Breakfast &amp; onion prep <small>· 5 min</small></a>
+            </div>
+          </div>
+          <div class="day-row" data-date="2026-12-25">
+            <span class="day-name">Fri<br>25</span>
+            <div class="day-details">
+              <a href="#eggs"><span>Morning</span>Baked eggs, bacon &amp; pastries <small>· 25 min</small></a>
+              <a href="#beef"><span>10:45 am</span>Bœuf bourguignon <small>· 60–75 min</small></a>
+              <a href="#lunch"><span>Noon</span>Leftover lunch <small>· 5 min</small></a>
+              <a href="#garnish"><span>1:30 pm</span>Pearl onions &amp; mushrooms <small>· 25–30 min</small></a>
+              <a href="#salad"><span>2:30 pm</span>Winter citrus salad <small>· 20 min</small></a>
+              <a href="#sauce"><span>When tender</span>Strain &amp; finish the wine sauce <small>· 20 min</small></a>
+              <a href="#sprouts"><span>3 pm prep</span>Balsamic Brussels sprouts <small>· 15 min</small></a>
+              <a href="#mash"><span>3:30 prep</span>Buttery mashed potatoes <small>· 25 min</small></a>
+              <a href="#dessert"><span>After dinner</span>Dutch apple pie à la mode <small>· 5 min</small></a>
+              <a href="#snacks"><span>Any day</span>Pepper jelly &amp; kielbasa <small>· 10 min</small></a>
+            </div>
+          </div>
         </nav>
+        <p class="recipe-note"><strong>Christmas dinner · 5:30 pm</strong>Start the beef at 10:45 am. At 4:35 start potatoes, at 4:45 roast sprouts, at 5:10 warm the garnishes in the beef. Toss salad last.</p>
       </section>
 
       <section class="recipes" aria-labelledby="recipes-title">
         <div class="section-heading">
           <div>
             <p class="eyebrow">Cook from here</p>
-            <h2 id="recipes-title">Recipes &amp; reheats</h2>
+            <h2 id="recipes-title">Cooking guide</h2>
           </div>
           <button class="text-button" id="collapse-button" type="button">Collapse all</button>
         </div>
@@ -102,192 +89,534 @@
           <span>Keep awake</span>
         </button>
 
-        <details class="recipe" id="sunday" data-date="2026-07-26" open>
+        <details class="recipe" id="board" data-date="2026-12-23" open>
           <summary>
-            <span class="summary-day">Sunday</span>
-            <span class="summary-title">Pulled-pork nachos</span>
-            <span class="summary-meta">15-20 min active · one large sheet pan</span>
+            <span class="summary-day">Wednesday · Noon</span>
+            <span class="summary-title">Arrival board</span>
+            <span class="summary-meta">20 min active · Lunch for eight</span>
           </summary>
           <div class="recipe-body">
-            <div class="recipe-note">
-              <strong>Keep dinner easy</strong>
-              Reserve extra pulled pork for lunches before building the nachos.
-            </div>
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Tortilla chips</span><strong>10-12 oz</strong></li>
-              <li><span>Cooked pulled pork</span><strong>about 1 lb</strong></li>
-              <li><span>Shredded cheese</span><strong>2-3 cups</strong></li>
-              <li><span>Black beans</span><strong>1 can, drained and rinsed</strong></li>
-              <li><span>Corn</span><strong>1 can, drained, or 1 1/2 cups frozen</strong></li>
-              <li><span>Bell pepper</span><strong>1, diced</strong></li>
-              <li><span>Sour cream or Greek yogurt</span><strong>for serving</strong></li>
-              <li><span>Salsa, avocado, lime, hot sauce, or jalapeños</span><strong>optional</strong></li>
+              <li><span>Baguette / crackers</span><strong>1 / 1 box</strong></li>
+              <li><span>Ham / salami / prosciutto</span><strong>8 / 8 / 4 oz</strong></li>
+              <li><span>Brie / cheddar / Gruyère</span><strong>8 / 6 / 4 oz</strong></li>
+              <li><span>Olives / cornichons</span><strong>½ cup each</strong></li>
+              <li><span>Fig jam / hummus</span><strong>¼ / 1 cup</strong></li>
+              <li><span>Cucumber / carrots</span><strong>1 / 3</strong></li>
+              <li><span>Apples / grapes</span><strong>2 / 1 lb</strong></li>
             </ul>
-            <h3>Do this</h3>
+            <h3>Method</h3>
             <ol class="steps">
-              <li>Heat oven to 400°F. Line a large rimmed sheet pan.</li>
-              <li>Warm the pulled pork briefly if it is cold and firm. Reserve any pork meant for lunches now.</li>
-              <li>Spread half the chips on the pan. Add half the pork, beans, corn, pepper, and cheese; repeat the layers.</li>
-              <li>Bake for 8-12 minutes, until the cheese melts and the edges are crisp.</li>
-              <li>Serve mild for the kids. Put sour cream and adult toppings on the table.</li>
+              <li>Set aside two baguettes for Thursday. Freeze one for garlic bread and let the other dry slightly for croutons. Save half the ham and extra cheese for sandwiches.</li>
+              <li>Slice the baguette, cheddar and Gruyère. Set out small portions of meats and cheeses with crackers, jam, olives and pickles. Refresh from the fridge as people arrive.</li>
+              <li>Cut vegetables into sticks and apples into wedges. Quarter grapes lengthwise for little ones. Add hummus. Refrigerate extras promptly. Dinner is covered.</li>
             </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
           </div>
         </details>
 
-        <details class="recipe prep-recipe" id="sunday-pasta-prep" data-date="2026-07-26">
+        <details class="recipe" id="dough" data-date="2026-12-23">
           <summary>
-            <span class="summary-day">Sunday prep</span>
-            <span class="summary-title">Creamy meatball fusilli for Monday &amp; Wednesday</span>
-            <span class="summary-meta">25-30 min active · two smaller dishes</span>
+            <span class="summary-day">Wednesday · 1 pm</span>
+            <span class="summary-title">Pie crust &amp; streusel</span>
+            <span class="summary-meta">20 min active · Chill overnight · one 9-inch pie</span>
           </summary>
           <div class="recipe-body">
-            <div class="recipe-note">
-              <strong>Future-meal prep</strong>
-              Make the sauce deliberately loose, then divide the pasta before baking so both reheat nights are protected.
-            </div>
+            <div class="recipe-note">For <a class="inline-link" href="#pie">Thursday’s Dutch apple pie</a>. Keep the two components separate.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>All-purpose flour</span><strong>2 cups, divided</strong></li>
+              <li><span>Cold unsalted butter</span><strong>14 tbsp, divided</strong></li>
+              <li><span>Fine salt</span><strong>½ tsp, divided</strong></li>
+              <li><span>Sugar</span><strong>1 tsp</strong></li>
+              <li><span>Ice water</span><strong>3–5 tbsp</strong></li>
+              <li><span>Brown sugar</span><strong>½ cup packed</strong></li>
+              <li><span>Cinnamon</span><strong>½ tsp</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>For the crust, mix 1¼ cups flour, ¼ tsp salt and white sugar. Cut in 8 tbsp diced cold butter until pea-sized bits remain. Toss in 3 tbsp ice water, then a teaspoon at a time just until a handful holds together.</li>
+              <li>Press into a disk, wrap and refrigerate overnight.</li>
+              <li>For the crumbs, rub the remaining ¾ cup flour, ¼ tsp salt and 6 tbsp butter with brown sugar and cinnamon. Squeeze into clumps. Refrigerate covered separately.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="snow" data-date="2026-12-23">
+          <summary>
+            <span class="summary-day">Wednesday · 2 pm</span>
+            <span class="summary-title">Almond snowballs</span>
+            <span class="summary-meta">25 min active · About 1 hr total · 32 cookies</span>
+          </summary>
+          <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Prepared meatballs</span><strong>1½ lb / 20-24 small</strong></li>
-              <li><span>Fusilli</span><strong>1 lb</strong></li>
+              <li><span>Soft unsalted butter</span><strong>1 cup</strong></li>
+              <li><span>Powdered sugar</span><strong>1½ cups, divided</strong></li>
+              <li><span>Vanilla / almond extract</span><strong>1 tsp / ¼ tsp</strong></li>
+              <li><span>Fine salt</span><strong>¼ tsp</strong></li>
+              <li><span>All-purpose flour</span><strong>2¼ cups (270 g)</strong></li>
+              <li><span>Finely chopped almonds</span><strong>1 cup</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Heat oven to 350°F. Line two half sheets with parchment. Beat butter and ½ cup powdered sugar until fluffy. Beat in extracts and salt.</li>
+              <li>Mix in flour on low just until combined, then almonds. If sticky, chill 15 minutes. Divide into 32 balls, 16 per sheet.</li>
+              <li>Bake 13–17 minutes until set and barely golden underneath. Swap racks halfway through. Cool 5 minutes.</li>
+              <li>Gently roll warm cookies in remaining sugar. Cool completely and roll again. Store airtight at room temperature, apart from the family cookies.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="dressing" data-date="2026-12-23">
+          <summary>
+            <span class="summary-day">Wednesday · 3 pm</span>
+            <span class="summary-title">Friday’s cider dressing</span>
+            <span class="summary-meta">5 min active · Makes about ½ cup</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Cider vinegar</span><strong>2 tbsp</strong></li>
+              <li><span>Dijon / honey</span><strong>2 tsp each</strong></li>
+              <li><span>Olive oil</span><strong>⅓ cup</strong></li>
+              <li><span>Fine salt / pepper</span><strong>¼ tsp / pinch</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Shake everything in a lidded jar until creamy. Taste for a sharp, lightly sweet finish.</li>
+              <li>Refrigerate. Take out while slicing the <a class="inline-link" href="#salad">Christmas citrus salad</a> and shake before using.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="cookies" data-date="2026-12-24">
+          <summary>
+            <span class="summary-day">Thursday · Morning</span>
+            <span class="summary-title">Family cookies</span>
+            <span class="summary-meta">Family recipe active · Finish before the pie</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">The family recipe is still with the baker. The <a class="inline-link" href="#snow">almond snowballs</a> are separate.</div>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Use the family recipe for quantities, oven setting and timing. Let the trays cool before decorating or packing.</li>
+              <li>Clear a rack for the pie. Move the frozen garlic bread baguette to the counter to thaw.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="pie" data-date="2026-12-24">
+          <summary>
+            <span class="summary-day">Thursday · 11 am</span>
+            <span class="summary-title">Dutch apple pie</span>
+            <span class="summary-meta">30 min active · 1¾ hr total + at least 4 hr cooling</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">Use <a class="inline-link" href="#dough">Wednesday’s dough and topping</a>. Start after the family cookies come out.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Chilled dough / streusel</span><strong>1 batch each</strong></li>
+              <li><span>Mixed baking apples</span><strong>3 lb</strong></li>
+              <li><span>Lemon juice</span><strong>1 tbsp</strong></li>
+              <li><span>Brown sugar</span><strong>½ cup</strong></li>
+              <li><span>Cornstarch</span><strong>3 tbsp</strong></li>
+              <li><span>Cinnamon / nutmeg</span><strong>1 tsp / ¼ tsp</strong></li>
+              <li><span>Fine salt</span><strong>¼ tsp</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Heat oven to 400°F with a rack in the lower third. Let the dough soften 5–10 minutes. Roll to 12 inches, fit into a 9-inch deep pie plate, crimp and chill.</li>
+              <li>Peel, core and slice apples ¼ inch thick. Toss with lemon, sugar, starch, spices and salt. Pack tightly into crust. Scatter cold streusel over the apples.</li>
+              <li>Set on a rimmed tray. Bake 20 minutes, lower to 350°F and bake 45–60 minutes more. Tent loosely if browning early. Look for bubbling near the center and tender apples under a knife.</li>
+              <li>Cool on a rack at least 4 hours. Cover when completely cool and hold at room temperature until <a class="inline-link" href="#dessert">Friday dessert</a>.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="pasta" data-date="2026-12-24">
+          <summary>
+            <span class="summary-day">Thursday · 2 pm</span>
+            <span class="summary-title">Assemble sausage rigatoni</span>
+            <span class="summary-meta">30 min active · 40 min total · two 9 × 13 pans</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">Use two metal pans so they can go from fridge to oven. <a class="inline-link" href="#bake">Bake both at dinner</a> and save 3–4 portions for Friday.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Rigatoni</span><strong>1½ lb</strong></li>
+              <li><span>Sweet Italian sausage</span><strong>1½ lb</strong></li>
               <li><span>Olive oil</span><strong>1 tbsp</strong></li>
-              <li><span>Onion</span><strong>1 small, finely chopped</strong></li>
-              <li><span>Garlic</span><strong>3 cloves, minced</strong></li>
-              <li><span>Cream cheese</span><strong>8 oz</strong></li>
-              <li><span>Milk</span><strong>2 cups</strong></li>
-              <li><span>Parmesan</span><strong>1 cup grated, divided</strong></li>
-              <li><span>Frozen peas</span><strong>1 cup</strong></li>
-              <li><span>Baby spinach</span><strong>5 oz, roughly chopped</strong></li>
-              <li><span>Lemon</span><strong>zest and juice of 1</strong></li>
-              <li><span>Fresh basil</span><strong>1 loosely packed cup, torn</strong></li>
-              <li><span>Reserved pasta water</span><strong>about 1 cup</strong></li>
-              <li><span>Salt and black pepper</span></li>
+              <li><span>Garlic, minced</span><strong>4 cloves</strong></li>
+              <li><span>Marinara</span><strong>2 × 24 oz</strong></li>
+              <li><span>Whole milk ricotta</span><strong>15 oz</strong></li>
+              <li><span>Shredded mozzarella</span><strong>16 oz</strong></li>
+              <li><span>Grated Parmesan</span><strong>1 cup</strong></li>
+              <li><span>Fresh basil, torn</span><strong>½ cup</strong></li>
+              <li><span>Salt / pepper</span><strong>to taste</strong></li>
             </ul>
-            <h3>Do this</h3>
+            <h3>Method</h3>
             <ol class="steps">
-              <li>Heat oven to 400°F. Lightly grease two 8-inch square dishes or similarly sized baking dishes.</li>
-              <li>If the meatballs are raw, brown and cook them through according to their package or recipe. If already cooked, warm them in the sauce later.</li>
-              <li>Boil fusilli in salted water for 3-4 minutes less than the package time. Reserve 1 cup pasta water, then drain.</li>
-              <li>Meanwhile, soften onion in oil for 5-6 minutes. Add garlic for 30 seconds. Lower the heat and whisk in cream cheese, milk, 3/4 cup Parmesan, and enough pasta water to make a loose sauce.</li>
-              <li>Fold in peas and spinach until the spinach begins to wilt. Add lemon zest, half the lemon juice, most of the basil, meatballs, and pasta. Taste; add salt, pepper, or the remaining lemon juice as needed.</li>
-              <li>Divide between the two dishes. Top with remaining Parmesan and bake 15-20 minutes, until bubbling but still saucy.</li>
-              <li>Cool both dishes. Label one Monday and one Wednesday, cover, and refrigerate. Save a little basil separately for Monday if practical.</li>
+              <li>Boil rigatoni in salted water 3 minutes shy of al dente. Save 1 cup pasta water and drain.</li>
+              <li>Meanwhile brown crumbled sausage in oil, 8–10 minutes. Stir in garlic for 30 seconds, then marinara and ½ cup pasta water. Simmer 3 minutes. Add more water if thick.</li>
+              <li>Mix ricotta with half the Parmesan, basil and pepper. Spread a little sauce in each pan. Toss pasta with remaining sauce and half the mozzarella.</li>
+              <li>Divide evenly between pans, dot each with half the ricotta mixture, then finish with remaining mozzarella and Parmesan. Cover and refrigerate promptly.</li>
             </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
           </div>
         </details>
 
-        <details class="recipe compact" id="monday" data-date="2026-07-27">
+        <details class="recipe" id="bread" data-date="2026-12-24">
           <summary>
-            <span class="summary-day">Monday</span>
-            <span class="summary-title">Creamy lemon-basil meatball fusilli</span>
-            <span class="summary-meta">5-10 min active · reheat only</span>
+            <span class="summary-day">Thursday · 3 pm</span>
+            <span class="summary-title">Croutons &amp; garlic butter</span>
+            <span class="summary-meta">10 min active · 25 min total</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Monday meatball fusilli dish</span><strong>prepared Sunday</strong></li>
-              <li><span>Milk</span><strong>small splash if needed</strong></li>
-              <li><span>Reserved basil, Parmesan, or lemon</span><strong>optional finish</strong></li>
-              <li><span>Salad or raw vegetables</span><strong>optional side</strong></li>
+              <li><span>Baguettes</span><strong>2</strong></li>
+              <li><span>Olive oil</span><strong>2 tbsp</strong></li>
+              <li><span>Soft butter</span><strong>6 tbsp</strong></li>
+              <li><span>Garlic, grated</span><strong>3 cloves</strong></li>
+              <li><span>Chopped parsley</span><strong>2 tbsp</strong></li>
+              <li><span>Fine salt</span><strong>¼ tsp</strong></li>
             </ul>
-            <h3>Do this</h3>
+            <h3>Method</h3>
             <ol class="steps">
-              <li>Add a splash of milk if the pasta looks tight. Cover and reheat in a 325°F oven or microwave individual portions until hot.</li>
-              <li>Finish with reserved basil and a squeeze of lemon if it needs brightness.</li>
+              <li>Heat oven to 375°F. Cube enough of the drier loaf for 4 cups. Toss with oil and half the salt. Toast on a half sheet 10–15 minutes, turning once. Cool and keep airtight.</li>
+              <li>Mix butter, garlic, parsley and remaining salt. Split the thawed loaf lengthwise, spread both halves and wrap in foil. Refrigerate until <a class="inline-link" href="#bake">dinner</a>.</li>
             </ol>
-            <p><a class="inline-link" href="#sunday-pasta-prep">See Sunday’s pasta prep</a></p>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
           </div>
         </details>
 
-        <details class="recipe" id="tuesday" data-date="2026-07-28">
+        <details class="recipe" id="bake" data-date="2026-12-24">
           <summary>
-            <span class="summary-day">Tuesday</span>
-            <span class="summary-title">Sausage &amp; sweet-potato tray bake</span>
-            <span class="summary-meta">15-20 min active · two sheet pans</span>
+            <span class="summary-day">Thursday · 5 pm</span>
+            <span class="summary-title">Rigatoni, Caesar &amp; garlic bread</span>
+            <span class="summary-meta">10 min active · 60–75 min total · dinner around 6:15</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">Use the <a class="inline-link" href="#pasta">assembled pans</a> and <a class="inline-link" href="#bread">bread and croutons</a>.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Chilled pasta pans</span><strong>2</strong></li>
+              <li><span>Prepared garlic bread</span><strong>1 loaf</strong></li>
+              <li><span>Romaine hearts</span><strong>3</strong></li>
+              <li><span>Caesar dressing</span><strong>½ cup, plus more to taste</strong></li>
+              <li><span>Croutons</span><strong>3–4 cups</strong></li>
+              <li><span>Shaved Parmesan</span><strong>½ cup</strong></li>
+              <li><span>Lemon</span><strong>½</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Heat oven to 375°F. Bake both pans covered for 35–45 minutes, swapping racks halfway. Uncover and bake 10–15 minutes more until bubbly and 165°F in both centers. Rest 10 minutes.</li>
+              <li>While pasta rests, heat garlic bread open-faced on a sheet for 8–10 minutes. Slice.</li>
+              <li>Chop, wash and dry romaine. Toss with dressing, lemon juice, croutons and Parmesan just before serving.</li>
+              <li>Reserve 3–4 portions of pasta in a shallow container and refrigerate promptly for <a class="inline-link" href="#lunch">Christmas lunch</a>.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="thaw" data-date="2026-12-24">
+          <summary>
+            <span class="summary-day">Thursday · Evening</span>
+            <span class="summary-title">Breakfast &amp; onion prep</span>
+            <span class="summary-meta">5 min active · Overnight thaw</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Mild sausages</span><strong>8-10 links / about 1 1/2 lb</strong></li>
-              <li><span>Sweet potatoes</span><strong>2, cut into 3/4-inch pieces</strong></li>
-              <li><span>Carrots</span><strong>4 large, cut into thick coins</strong></li>
-              <li><span>Onion</span><strong>1 large, cut into wedges</strong></li>
-              <li><span>Broccoli</span><strong>1 large head, cut into florets</strong></li>
+              <li><span>Frozen pearl onions</span><strong>1 lb</strong></li>
+              <li><span>Plain bakery pastries</span><strong>10–12</strong></li>
+              <li><span>English muffins</span><strong>8</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Move frozen onions to a covered bowl in the fridge for <a class="inline-link" href="#garnish">Friday’s braised onions</a>.</li>
+              <li>If frozen, thaw plain pastries and English muffins wrapped overnight. Set aside ½ lb bacon for the beef and 1½ lb for <a class="inline-link" href="#eggs">breakfast</a>.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="eggs" data-date="2026-12-25">
+          <summary>
+            <span class="summary-day">Friday · Morning</span>
+            <span class="summary-title">Baked eggs, bacon &amp; pastries</span>
+            <span class="summary-meta">25 min active · 45–55 min total · serves eight</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">Adapted from Sarah Copeland’s <a class="inline-link" href="https://cooking.nytimes.com/recipes/1019768-baked-eggs-for-a-crowd">Baked Eggs for a Crowd</a>. Keep 8 oz bacon for the beef.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Bacon</span><strong>1½ lb</strong></li>
+              <li><span>Eggs</span><strong>14</strong></li>
+              <li><span>Heavy cream</span><strong>1½ cups</strong></li>
+              <li><span>Butter</span><strong>2 tbsp + greasing</strong></li>
+              <li><span>Chives and parsley</span><strong>⅓ cup chopped</strong></li>
+              <li><span>Flaky salt / pepper</span><strong>to taste</strong></li>
+              <li><span>English muffins</span><strong>8</strong></li>
+              <li><span>Pastries / berries</span><strong>10–12 / 1½ lb</strong></li>
+              <li><span>Clementines</span><strong>6</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Set out fruit and <a class="inline-link" href="#thaw">thawed pastries</a>. Spread bacon in one layer over two rimmed half sheets. Bake at 400°F until crisp, about 18–25 minutes. Swap racks halfway. Drain on towels and remove both greasy trays.</li>
+              <li>Raise oven to 500°F. Butter two shallow metal baking dishes rated for that heat. Divide cream and diced butter between them. Crack 7 eggs into each, spaced apart. Season lightly.</li>
+              <li>Bake when everyone is ready. Start checking at 8 minutes. Look for set whites and firm yolks, especially for kids. Allow extra time as needed. Toast split muffins while the eggs cook.</li>
+              <li>Sprinkle with herbs. Spoon eggs and hot cream into shallow bowls with muffins for dipping. Serve immediately with bacon.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="beef" data-date="2026-12-25">
+          <summary>
+            <span class="summary-day">Friday · 10:45 am</span>
+            <span class="summary-title">Bœuf bourguignon</span>
+            <span class="summary-meta">60–75 min active · Allow 6½ hours including garnish, sauce and buffer</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">Julia Child–style, scaled for eight. Use a wide 7–8 qt Dutch oven or divide between two covered pots with room to simmer. Allow another 45 minutes of hands-on work for the garnishes and sauce. Dinner at 5:30.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Boneless chuck, trimmed</span><strong>4½–5 lb</strong></li>
+              <li><span>Bacon, thick strips</span><strong>8 oz</strong></li>
+              <li><span>Neutral oil</span><strong>1–2 tbsp</strong></li>
+              <li><span>Fine salt / pepper</span><strong>2 tsp / 1 tsp</strong></li>
+              <li><span>Carrots, sliced</span><strong>2 large</strong></li>
+              <li><span>Yellow onions, sliced</span><strong>2</strong></li>
+              <li><span>Flour</span><strong>3 tbsp</strong></li>
+              <li><span>Dry red Burgundy or Pinot Noir</span><strong>750 ml</strong></li>
+              <li><span>Low-salt beef stock</span><strong>2–3½ cups</strong></li>
+              <li><span>Tomato paste</span><strong>2 tbsp</strong></li>
+              <li><span>Garlic, crushed</span><strong>4 cloves</strong></li>
+              <li><span>Thyme / bay</span><strong>6 sprigs / 2 leaves</strong></li>
+              <li><span>Parsley stems</span><strong>6</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Heat oven to 450°F. Cut chuck into 2-inch pieces, trim hard fat, pat very dry. Cut bacon across into ¼-inch lardons. If very smoky, simmer bacon in water 10 minutes, drain and dry first.</li>
+              <li>Render bacon in a large Dutch oven over medium heat until lightly browned, 6–8 minutes. Lift out. Leave about 2 tbsp fat. Add oil as needed.</li>
+              <li>Season beef with salt and pepper. Sear over medium-high in 5–6 uncrowded batches. Let each broad face build a dark crust before turning, about 2–3 minutes per side. Transfer to a tray. If the fond threatens to scorch, loosen with a splash of wine and save it.</li>
+              <li>Brown sliced carrots and onions in the same pot for 7–9 minutes. Pour off excess fat. Cook tomato paste with the vegetables until brick red, then stir in garlic for 30 seconds.</li>
+            </ol>
+            <h3>Toast the flour and braise</h3>
+            <ol class="steps">
+              <li>Remove vegetables. Return beef and lardons to the pot, toss with flour and put in the oven uncovered for 4 minutes. Turn the meat and toast another 4 minutes. Reduce oven to 325°F.</li>
+              <li>Add wine, scraping the bottom thoroughly. Return vegetables, collected juices and saved deglazing liquid. Add thyme, bay, parsley stems and enough stock to barely cover the meat. Reserve ½ cup stock for the onions.</li>
+              <li>Bring just to a simmer. Cover and braise on a lower rack, aiming to start by noon. Check after 30 minutes for an occasional lazy bubble. Lower heat to 300°F if boiling. Turn pieces halfway and add hot water if liquid runs low.</li>
+              <li>Start checking at 2¾ hours. Allow 3–4 hours or longer. A fork should slide in easily and twist apart a chunk. If chewy, cover and give it another 20–30 minutes. Meanwhile make the <a class="inline-link" href="#garnish">pearl onions and mushrooms</a>.</li>
+              <li>Once tender, go straight to <a class="inline-link" href="#sauce">straining and finishing the sauce</a>.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="lunch" data-date="2026-12-25">
+          <summary>
+            <span class="summary-day">Friday · Noon</span>
+            <span class="summary-title">Leftover lunch</span>
+            <span class="summary-meta">5 min active · 10 min total</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Reserved pasta</span><strong>3–4 portions</strong></li>
+              <li><span>Sandwich bread</span><strong>8 slices</strong></li>
+              <li><span>Ham or turkey / cheese</span><strong>8 oz / 4 oz</strong></li>
+              <li><span>Mustard or mayo</span><strong>to taste</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Microwave individual portions of <a class="inline-link" href="#bake">Thursday’s rigatoni</a> covered with a splash of water, stirring halfway, until 165°F throughout.</li>
+              <li>Set out bread, meat, cheese and condiments for sandwiches while the beef braises.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="garnish" data-date="2026-12-25">
+          <summary>
+            <span class="summary-day">Friday · 1:30 pm</span>
+            <span class="summary-title">Pearl onions &amp; mushrooms</span>
+            <span class="summary-meta">25–30 min active · 45 min total · for the beef</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">For the <a class="inline-link" href="#beef">bourguignon</a>. Use the same wide skillet for both batches of vegetables.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Thawed pearl onions</span><strong>1 lb</strong></li>
+              <li><span>Cremini mushrooms</span><strong>1 lb</strong></li>
+              <li><span>Butter</span><strong>3 tbsp</strong></li>
+              <li><span>Olive oil</span><strong>2 tbsp</strong></li>
+              <li><span>Reserved beef stock</span><strong>½ cup</strong></li>
+              <li><span>Thyme / bay</span><strong>2 sprigs / 1 leaf</strong></li>
+              <li><span>Salt / pepper</span><strong>to taste</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Drain and pat dry the <a class="inline-link" href="#thaw">thawed onions</a>. Heat 1 tbsp each butter and oil in a wide skillet over medium heat. Roll onions gently for 8–10 minutes until golden in patches without breaking the layers.</li>
+              <li>Add stock, thyme and bay. Cover and simmer gently until tender, about 10–20 minutes for frozen peeled onions. Uncover and reduce to a glossy film. Discard herbs and save any juices.</li>
+              <li>Wipe mushrooms clean, dry well and quarter, leaving tiny ones whole. Wipe the skillet dry. Heat ½ tbsp oil and 1 tbsp butter over medium-high until foaming subsides.</li>
+              <li>Brown half the mushrooms in a single layer. Leave undisturbed until the first side colors, then toss until deeply browned, 5–7 minutes. Repeat with remaining oil, butter and mushrooms. Season after browning.</li>
+              <li>Keep garnishes separate from the braise so the mushrooms stay browned and onions stay whole. Refrigerate until <a class="inline-link" href="#sauce">the final simmer</a>.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="salad" data-date="2026-12-25">
+          <summary>
+            <span class="summary-day">Friday · 2:30 pm</span>
+            <span class="summary-title">Winter citrus salad</span>
+            <span class="summary-meta">20 min active · Finish at the table</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Red cabbage</span><strong>½ small head</strong></li>
+              <li><span>Fennel</span><strong>1 bulb</strong></li>
+              <li><span>Large oranges</span><strong>3</strong></li>
+              <li><span>Pomegranate seeds</span><strong>½ cup</strong></li>
+              <li><span>Parsley leaves</span><strong>¼ cup</strong></li>
+              <li><span>Cider dressing</span><strong>⅓–½ cup</strong></li>
+              <li><span>Fine salt</span><strong>pinch</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Core and very thinly shave cabbage and fennel. Toss cabbage with a pinch of salt. Save the fennel fronds.</li>
+              <li>Cut peel and white pith off oranges, cut segments free between membranes and catch juice in a bowl. Toss fennel in a spoonful of the juice. Chill everything separately.</li>
+              <li>At dinner, shake <a class="inline-link" href="#dressing">Wednesday’s dressing</a>. Toss cabbage and fennel with ⅓ cup. Fold in orange, parsley and pomegranate, add dressing to taste and scatter the fronds on top.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="sauce" data-date="2026-12-25">
+          <summary>
+            <span class="summary-day">Friday · When tender</span>
+            <span class="summary-title">Strain &amp; finish the wine sauce</span>
+            <span class="summary-meta">20 min active · 30–45 min total · finish by 5:25</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">Start as soon as the <a class="inline-link" href="#beef">beef</a> is tender. Add the <a class="inline-link" href="#garnish">separately cooked garnishes</a> close to dinner. The oven can now go up to 425°F.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Braise and all its juices</span><strong>1 pot</strong></li>
+              <li><span>Braised onions and mushrooms</span><strong>both batches</strong></li>
+              <li><span>Parsley, chopped</span><strong>3 tbsp</strong></li>
+              <li><span>Salt / pepper</span><strong>to taste</strong></li>
+              <li><span>Cider vinegar, if needed</span><strong>½–1 tsp</strong></li>
+              <li><span>Soft butter + flour, if needed</span><strong>1 tbsp each</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Set a large sieve over a saucepan to catch every drop. Lift tender beef and bacon out carefully. Strain the liquid, letting the spent aromatics drain without forcing them through. Wipe out the Dutch oven and return the meat.</li>
+              <li>Skim excess fat. Bring sauce to a brisk simmer, skimming again. Reduce until it lightly coats a spoon and a finger drawn across leaves a clean line, usually 10–20 minutes. Aim for roughly 4 cups, judging by texture.</li>
+              <li>If too thick or salty, loosen with water. If thin but already concentrated, knead equal parts soft butter and flour together, whisk in a little at a time and simmer 5 minutes. Taste for salt, pepper and a few drops of vinegar if flat.</li>
+              <li>Pour sauce over beef. If ahead, hold covered on very low heat above 140°F, checking often. Keep hot without boiling. At 5:10 fold in the onions, their juices and mushrooms. Simmer gently until hot throughout, about 10 minutes, basting the meat.</li>
+              <li>Finish with parsley and spoon over <a class="inline-link" href="#mash">buttery mash</a>. Chill leftovers promptly in shallow containers for cottage pie.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="sprouts" data-date="2026-12-25">
+          <summary>
+            <span class="summary-day">Friday · 3 pm prep</span>
+            <span class="summary-title">Balsamic Brussels sprouts</span>
+            <span class="summary-meta">15 min active · Roast at 4:45 · 25–35 min</span>
+          </summary>
+          <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Brussels sprouts</span><strong>2 lb</strong></li>
               <li><span>Olive oil</span><strong>3 tbsp</strong></li>
-              <li><span>Garlic powder and dried oregano</span><strong>1 tsp each</strong></li>
-              <li><span>Salt and black pepper</span></li>
-              <li><span>Mustard, barbecue sauce, or lemon</span><strong>optional at the table</strong></li>
+              <li><span>Fine salt / pepper</span><strong>¾ tsp / ¼ tsp</strong></li>
+              <li><span>Balsamic vinegar</span><strong>2 tbsp</strong></li>
+              <li><span>Honey</span><strong>2 tsp</strong></li>
             </ul>
-            <h3>Do this</h3>
+            <h3>Method</h3>
             <ol class="steps">
-              <li>Heat oven to 425°F. Put racks in the upper and lower thirds.</li>
-              <li>Toss sweet potatoes, carrots, and onion with 2 tbsp oil and the seasonings. Spread across two rimmed sheet pans with room between pieces.</li>
-              <li>Add sausages and roast for 20 minutes. Rotate the pans and turn the sausages.</li>
-              <li>Toss broccoli with the remaining oil, add it to the pans, and roast 15-20 minutes more until the vegetables brown and the sausages are cooked through.</li>
-              <li>Serve with a bright or sharp condiment at the table. Keep the base seasoning mild.</li>
+              <li>Trim and halve sprouts through the stems. Quarter very large ones. Dry well and refrigerate until roasting.</li>
+              <li>Once beef leaves the oven, heat to 425°F. At 4:45 toss sprouts with oil, salt and pepper. Spread cut side down on a bare half sheet with gaps, using a second pan if crowded.</li>
+              <li>Roast until deeply brown underneath and tender, 25–35 minutes. Whisk vinegar and honey together, toss with hot sprouts and serve immediately.</li>
             </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
           </div>
         </details>
 
-        <details class="recipe compact" id="wednesday" data-date="2026-07-29">
+        <details class="recipe" id="mash" data-date="2026-12-25">
           <summary>
-            <span class="summary-day">Wednesday</span>
-            <span class="summary-title">Creamy meatball fusilli leftovers</span>
-            <span class="summary-meta">5-10 min active · reheat only</span>
+            <span class="summary-day">Friday · 3:30 prep</span>
+            <span class="summary-title">Buttery mashed potatoes</span>
+            <span class="summary-meta">25 min active · Cook at 4:35 · 45 min total cooking</span>
+          </summary>
+          <div class="recipe-body">
+            <div class="recipe-note">For celery root mash, replace 1 lb potatoes with 1 lb trimmed celery root.</div><h3>Ingredients</h3>
+            <ul class="ingredients">
+              <li><span>Yukon Gold potatoes</span><strong>4 lb</strong></li>
+              <li><span>Unsalted butter</span><strong>8 tbsp</strong></li>
+              <li><span>Heavy cream</span><strong>¾–1 cup</strong></li>
+              <li><span>Fine salt</span><strong>2 tsp + to taste</strong></li>
+              <li><span>Black pepper</span><strong>to taste</strong></li>
+            </ul>
+            <h3>Method</h3>
+            <ol class="steps">
+              <li>Peel potatoes and cut into even 1½-inch chunks. Cover with cold water in a large pot. If using celery root, peel deeply and cut into smaller ¾-inch cubes.</li>
+              <li>At 4:35 add salt and bring to a boil. Lower to a simmer for 18–25 minutes until completely tender. Warm butter and ¾ cup cream in a small pan.</li>
+              <li>Drain well, return to the warm pot and steam dry on low for a minute. Mash or rice while hot. Fold in warm dairy gradually, adding remaining cream as needed. Taste for salt and pepper.</li>
+              <li>Cover off heat until dinner. Loosen with warm cream if needed. Dress the <a class="inline-link" href="#salad">salad</a> while the beef finishes.</li>
+            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
+          </div>
+        </details>
+
+        <details class="recipe" id="dessert" data-date="2026-12-25">
+          <summary>
+            <span class="summary-day">Friday · After dinner</span>
+            <span class="summary-title">Dutch apple pie à la mode</span>
+            <span class="summary-meta">5 min active · Serve at room temperature or warm</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Wednesday meatball fusilli dish</span><strong>prepared Sunday</strong></li>
-              <li><span>Milk</span><strong>small splash if needed</strong></li>
-              <li><span>Bagged salad, cucumber, carrots, or celery</span><strong>side</strong></li>
+              <li><span>Baked pie</span><strong>1</strong></li>
+              <li><span>Vanilla ice cream</span><strong>8 scoops</strong></li>
             </ul>
-            <h3>Do this</h3>
+            <h3>Method</h3>
             <ol class="steps">
-              <li>Add a splash of milk, cover, and reheat in a 325°F oven or microwave individual portions until hot.</li>
-              <li>Serve with salad or raw vegetables to keep the plate fresh.</li>
+              <li>Cut <a class="inline-link" href="#pie">Thursday’s pie</a> into eight slices. Serve as is or warm individual slices on plates in the microwave for 20–30 seconds.</li>
+              <li>Add vanilla ice cream just before serving.</li>
             </ol>
-            <p><a class="inline-link" href="#sunday-pasta-prep">See Sunday’s pasta prep</a></p>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
           </div>
         </details>
 
-        <details class="recipe compact" id="thursday" data-date="2026-07-30">
+        <details class="recipe" id="snacks" data-date="2026-12-25">
           <summary>
-            <span class="summary-day">Thursday</span>
-            <span class="summary-title">Charcuterie picnic plates</span>
-            <span class="summary-meta">10 min active · assembly only</span>
+            <span class="summary-day">Friday · Any day</span>
+            <span class="summary-title">Pepper jelly &amp; kielbasa</span>
+            <span class="summary-meta">10 min active · Optional · 15 min total</span>
           </summary>
           <div class="recipe-body">
             <h3>Ingredients</h3>
             <ul class="ingredients">
-              <li><span>Assorted cured meats and cheeses</span></li>
-              <li><span>Crackers</span></li>
-              <li><span>Cucumber and remaining bell pepper</span><strong>sliced</strong></li>
-              <li><span>Carrots and celery</span><strong>cut into sticks</strong></li>
-              <li><span>Fruit</span></li>
-              <li><span>Mustard, pickles, or dip</span><strong>optional</strong></li>
+              <li><span>Cream cheese</span><strong>8 oz</strong></li>
+              <li><span>Pepper jelly</span><strong>⅓ cup</strong></li>
+              <li><span>Butter crackers</span><strong>1 sleeve</strong></li>
+              <li><span>Smoked kielbasa, fully cooked</span><strong>1 package</strong></li>
+              <li><span>Dijon / whole grain mustard</span><strong>1 tbsp each</strong></li>
+              <li><span>Honey</span><strong>1 tbsp</strong></li>
             </ul>
-            <h3>Do this</h3>
+            <h3>Method</h3>
             <ol class="steps">
-              <li>Arrange meats, cheeses, crackers, vegetables, and fruit on one board or individual plates.</li>
-              <li>Keep stronger cured meats separate from the simplest kid options.</li>
-              <li>Use up cut produce that should not roll into the weekend.</li>
+              <li>Spread cream cheese on a small plate and spoon pepper jelly over it. Serve with crackers.</li>
+              <li>Mix mustards and honey. Slice kielbasa into half-moons and brown in a skillet over medium heat for 6–8 minutes, turning until hot. Serve with the mustard.</li>
             </ol>
-          </div>
-        </details>
-
-        <details class="recipe compact" id="friday" data-date="2026-07-31">
-          <summary>
-            <span class="summary-day">Friday</span>
-            <span class="summary-title">Eat out or takeout</span>
-            <span class="summary-meta">No cooking · default off night</span>
-          </summary>
-          <div class="recipe-body">
-            <h3>Do this</h3>
-            <ol class="steps">
-              <li>Keep Friday as the no-cooking night.</li>
-              <li>Before ordering, freeze any remaining cooked food that should not carry into the weekend.</li>
-            </ol>
+            <a class="inline-link" href="#week-overview">↑ Back to the plan</a>
           </div>
         </details>
       </section>
@@ -299,8 +628,9 @@
               <span class="eyebrow">Earlier menus</span>
               <span class="archive-title" id="archive-title">Past weeks</span>
             </span>
-            <span class="archive-count">4 weeks</span>
+            <span class="archive-count">5 weeks</span>
           </summary>
+          <p><a class="inline-link" href="archive/2026-07-26-to-2026-07-31.html">July 26–31, 2026</a></p>
           <p><a class="inline-link" href="archive/2026-07-13-to-2026-07-18.html">July 13-18, 2026</a></p>
           <p><a class="inline-link" href="archive/2026-07-06-to-2026-07-09.html">July 6-9, 2026</a></p>
           <p><a class="inline-link" href="archive/2026-06-18-to-2026-06-24.html">June 18-24, 2026</a></p>
@@ -310,7 +640,7 @@
     </main>
 
     <footer>
-      <p>Made for weeknight cooking.</p>
+      <p>Christmas 2026</p>
       <a href="#week-overview">Back to top</a>
     </footer>
   </body>

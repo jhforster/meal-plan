@@ -598,3 +598,46 @@ footer a {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Christmas schedule */
+.holiday .day-row {
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  align-items: start;
+}
+
+.holiday .day-name {
+  padding-top: 0.55rem;
+  text-align: center;
+}
+
+.holiday .day-details a {
+  display: block;
+  padding: 0.6rem 0;
+  font-weight: 600;
+  font-size: 0.94rem;
+  text-decoration: none;
+}
+
+.holiday .day-details a + a {
+  border-top: 1px solid var(--line);
+}
+
+.holiday .day-details a span {
+  display: inline-block;
+  margin-right: 0.6rem;
+  color: var(--info);
+  font-size: 0.8rem;
+}
+
+.holiday .day-details small,
+.holiday .recipe .summary-day {
+  color: var(--muted);
+}
+
+.holiday .ingredients strong {
+  max-width: 48%;
+}
+
+.holiday .steps + h3 {
+  margin-top: 1.8rem;
+}

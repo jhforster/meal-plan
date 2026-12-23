@@ -37,9 +37,19 @@ function placeWakeButton(recipe) {
   wakeButton.hidden = false;
 }
 
-placeWakeButton(todayRecipes[0] || recipes.find((recipe) => recipe.open));
+const linked = recipes.find((recipe) => '#' + recipe.id === location.hash);
+if (linked) linked.open = true;
+placeWakeButton(linked || todayRecipes[0] || recipes.find((recipe) => recipe.open));
+
+function updateCollapseLabel() {
+  if (collapseButton) {
+    collapseButton.textContent = recipes.some((recipe) => recipe.open) ? "Collapse all" : "Open all";
+  }
+}
+updateCollapseLabel();
 
 recipes.forEach((recipe) => {
+  recipe.addEventListener("toggle", updateCollapseLabel);
   recipe.querySelector("summary")?.addEventListener("click", () => {
     if (!recipe.open) {
       placeWakeButton(recipe);
@@ -67,7 +77,9 @@ collapseButton?.addEventListener("click", () => {
     recipe.open = shouldOpen;
   });
   collapseButton.textContent = shouldOpen ? "Collapse all" : "Open all";
-  if (!shouldOpen) {
+  if (shouldOpen) {
+    placeWakeButton(todayRecipes[0] || recipes[0]);
+  } else if (wakeButton) {
     wakeButton.hidden = true;
   }
 });
